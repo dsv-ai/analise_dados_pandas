@@ -1,0 +1,13 @@
+data,produto,categoria,quantidade,preco_unitario,regiao
+2024-01-05,Notebook,Eletrônicos,3,2500.00,Sudeste
+2024-01-12,Cadeira Gamer,Móveis,5,800.00,Sul
+2024-01-20,Mouse,Eletrônicos,10,120.00,Nordeste
+2024-02-03,Monitor,Eletrônicos,4,1200.00,Sudeste
+2024-02-15,Mesa,Móveis,2,650.00,Centro-Oeste
+2024-02-22,Teclado,Eletrônicos,8,200.00,Sul
+2024-03-10,Headset,Eletrônicos,6,350.00,Nordeste
+2024-03-18,Sofá,Móveis,1,1800.00,Sudeste
+2024-03-25,Webcam,Eletrônicos,7,280.00,Norte
+2024-04-02,Estante,Móveis,3,420.00,Sul
+2024-04-14,Notebook,Eletrônicos,2,2500.00,Norte
+2024-04-28,Cadeira Gamer,Móveis,4,800.00,Sudeste
